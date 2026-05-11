@@ -34,3 +34,26 @@
                         </span>
                     </td>
                     <td>{{ $favorito->nota ?? '-' }}</td>
+                    <td>
+                        <a href="{{ route('favoritos.show', $favorito->id_favorito) }}" class="btn btn-info btn-sm">
+                            <i class="bi bi-eye"></i>
+                        </a>
+                        <a href="{{ route('favoritos.edit', $favorito->id_favorito) }}" class="btn btn-warning btn-sm">
+                            <i class="bi bi-pencil"></i>
+                        </a>
+                        <form method="POST" action="{{ route('favoritos.destroy', $favorito->id_favorito) }}" class="d-inline">
+                            @csrf @method('DELETE')
+                            <button class="btn btn-danger btn-sm" onclick="return confirm('¿Eliminar favorito?')">
+                                <i class="bi bi-trash"></i>
+                            </button>
+                        </form>
+                    </td>
+                </tr>
+                @empty
+                <tr><td colspan="7" class="text-center text-muted">No hay favoritos registrados</td></tr>
+                @endforelse
+            </tbody>
+        </table>
+    </div>
+</div>
+@endsection

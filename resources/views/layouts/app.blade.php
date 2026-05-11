@@ -6,6 +6,7 @@
     <title>AutoMarket - @yield('titulo', 'Inicio')</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    @vite(['resources/js/app.js'])
 </head>
 <body class="bg-light">
 
@@ -45,9 +46,6 @@
                 </li>
                 <li class="nav-item">
                     <a class="nav-link" href="{{ route('historial') }}">Historial</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link text-warning" href="/uso-vue">Uso de Vue</a>
                 </li>
             </ul>
             <div class="d-flex align-items-center">

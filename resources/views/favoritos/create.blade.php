@@ -43,4 +43,13 @@
                 </div>
                 <div class="col-md-6 mb-3">
                     <label class="form-label">Nota</label>
-                    <input type="text" name="nota" class="form-control" value="{{ old
+                    <input type="text" name="nota" class="form-control" value="{{ old('nota') }}">
+                </div>
+            </div>
+            <button type="submit" class="btn btn-primary">
+                <i class="bi bi-save"></i> Guardar
+            </button>
+        </form>
+    </div>
+</div>
+@endsection
